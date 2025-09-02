@@ -1,0 +1,49 @@
+# Core FastAPI and async support
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Pydantic for data validation
+pydantic
+
+# LangChain and LangGraph
+langchain
+langchain-openai
+langchain-groq
+langchain-google-genai
+langchain-community
+langchain-core
+langgraph
+
+# Document processing
+PyPDF2
+pandas
+openpyxl
+xlrd
+
+# Vector stores and embeddings
+faiss-cpu
+sentence-transformers
+
+# Advanced RAG components
+rank-bm25
+nltk
+
+# HTTP client
+httpx
+aiohttp
+
+# Streamlit frontend
+streamlit
+plotly
+
+# Environment management
+python-dotenv
+
+# Utilities
+typing-extensions
+pathlib2
+
+# Optional: For better performance
+numpy
+scipy
